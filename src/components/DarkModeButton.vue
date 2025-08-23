@@ -30,7 +30,7 @@ function applyStyles() {
 
 function toggleDarkMode() {
   isDarkMode.value = !isDarkMode.value;
-  localStorage.setItem('darkMode', JSON.stringify(isDarkMode.value));
+  localStorage.setItem('darkModeNR', JSON.stringify(isDarkMode.value));
   applyStyles();
 }
 
